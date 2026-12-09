@@ -1,0 +1,8 @@
+CSV
+
+book_id,title,genre,condition.status
+BK-101,Pride and Prejudice,Classic,Good,Available
+BK-102,The Time Machine,Sci-Fi,Fair,Checked Out
+BK-103,Moby-Dick,Classic,Good,Available
+BK-104,Emma,Classic,Like New,Avaliable
+BK-105,The War of the Worlds,Sci-Fi,Fair,Damaged
